@@ -1,0 +1,158 @@
+[
+  {
+    "Phytochemical": "L-Arabinose",
+    "SMILES": "O[C@H]1COC([C@@H]([C@H]1O)O)O"
+  },
+  {
+    "Phytochemical": "Ascorbic acid",
+    "SMILES": "OC[C@@H]([C@H]1OC(=O)C(=C1O)O)O"
+  },
+  {
+    "Phytochemical": "Phytic acid",
+    "SMILES": "OP(=O)(OC1C(OP(=O)(O)O)C(OP(=O)(O)O)C(C(C1OP(=O)(O)O)OP(=O)(O)O)OP(=O)(O)O)O"
+  },
+  {
+    "Phytochemical": "Oxalic acid",
+    "SMILES": "OC(=O)C(=O)O"
+  },
+  {
+    "Phytochemical": "beta-Carotene",
+    "SMILES": "C/C(=CC=CC=C(C=CC=C(C=CC1=C(C)CCCC1(C)C)/C)/C)/C=C/C=C(/C=C/C1=C(C)CCCC1(C)C)C"
+  },
+  {
+    "Phytochemical": "Punarnavoside",
+    "SMILES": "OC[C@H]1O[C@@H](Oc2cc(O)c(cc2Cc2ccccc2)OC(=O)CCc2ccc(cc2)O)[C@@H]([C@H]([C@@H]1O)O)O"
+  },
+  {
+    "Phytochemical": "boeravinone D",
+    "SMILES": "COC1Oc2cc(O)ccc2-c2c1oc1cc(O)c(c(c1c2=O)O)C"
+  },
+  {
+    "Phytochemical": "boeravinone E",
+    "SMILES": "Oc1ccc2-c3c(C(Oc2c1)O)oc1c(c3=O)c(O)c(c(c1)O)C"
+  },
+  {
+    "Phytochemical": "boeravinone C",
+    "SMILES": "COc1cc2OC3COc4c(C3(C(=O)c2c(c1C)O)O)cccc4O"
+  },
+  {
+    "Phytochemical": "Liriodenine",
+    "SMILES": "O=C1c2ccccc2-c2c3c1nccc3cc1c2OCO1"
+  },
+  {
+    "Phytochemical": "Liriodendrin",
+    "SMILES": "OC[C@H]1O[C@@H](Oc2c(OC)cc(cc2OC)[C@H]2OC[C@H]3[C@@H]2CO[C@@H]3c2cc(OC)c(c(c2)OC)O[C@@H]2O[C@H](CO)[C@H]([C@@H]([C@H]2O)O)O)[C@@H]([C@H]([C@@H]1O)O)O"
+  },
+  {
+    "Phytochemical": "Eupalitin",
+    "SMILES": "COc1cc2oc(c3ccc(cc3)O)c(c(=O)c2c(c1OC)O)O"
+  },
+  {
+    "Phytochemical": "1-Triacontanol",
+    "SMILES": "CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCO"
+  },
+  {
+    "Phytochemical": "Betuletrin",
+    "SMILES": "OC[C@H]1O[C@@H](Oc2c(oc3c(c2=O)c(O)c(c(c3)OC)OC)c2ccc(cc2)O)[C@@H]([C@H]([C@H]1O)O)O"
+  },
+  {
+    "Phytochemical": "Hentriacontane",
+    "SMILES": "CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCC"
+  },
+  {
+    "Phytochemical": "boeravinone B",
+    "SMILES": "OC1Oc2ccccc2-c2c1oc1cc(O)c(c(c1c2=O)O)C"
+  },
+  {
+    "Phytochemical": "boeravinone A",
+    "SMILES": "COC1Oc2ccccc2-c2c1oc1cc(O)c(c(c1c2=O)O)C"
+  },
+  {
+    "Phytochemical": "Ursolic acid",
+    "SMILES": "C[C@@H]1CC[C@]2([C@@H]([C@H]1C)C1=CC[C@H]3[C@@]([C@@]1(CC2)C)(C)CC[C@@H]1[C@]3(C)CC[C@@H](C1(C)C)O)C(=O)O"
+  },
+  {
+    "Phytochemical": "20-Hydroxyecdysone",
+    "SMILES": "O[C@H]1C[C@@]2(C)[C@@H](C[C@H]1O)C(=O)C=C1[C@@H]2CC[C@]2([C@@]1(O)CC[C@@H]2[C@]([C@@H](CCC(O)(C)C)O)(O)C)C"
+  },
+  {
+    "Phytochemical": "boeravinone F",
+    "SMILES": "Oc1ccc2c(c1)oc(=O)c1c2c(=O)c2c(o1)cc(c(c2O)C)O"
+  },
+  {
+    "Phytochemical": "Boerhavisterol",
+    "SMILES": "CC[C@@H](C(C)C)CC[C@H]([C@H]1CC[C@@H]2[C@]1(C)CCC=C2C/C=C/1C[C@@H](O)CC[C@H]1C)C"
+  },
+  {
+    "Phytochemical": "Boerhadiffusene",
+    "SMILES": "CC(CCCC1CCCC(C1)(C)C)CCCC(C/C=C/C1=C(C)CCCC1(C)C)C"
+  },
+  {
+    "Phytochemical": "Diffusarotenoid",
+    "SMILES": "CCCCC(=O)OC1Oc2c(O)cccc2-c2c1oc1cc(O)c(cc1c2=O)C"
+  },
+  {
+    "Phytochemical": "Boerhavilanostenyl benzoate",
+    "SMILES": "OC[C@H]1O[C@@H](OCC(CCC[C@H]([C@H]2CC[C@@]3([C@]2(C)CC[C@@H]2[C@H]3CC=C3[C@]2(C)CCC(=O)C3(C)C)C)C)C)[C@@H]([C@H]([C@@H]1OC(=O)c1ccccc1)O)O"
+  },
+  {
+    "Phytochemical": "beta-Sitosterol",
+    "SMILES": "CC[C@@H](C(C)C)CC[C@H]([C@H]1CC[C@@H]2[C@]1(C)CC[C@H]1[C@H]2CC=C2[C@]1(C)CC[C@@H](C2)O)C"
+  },
+  {
+    "Phytochemical": "3,3',5-Trihydroxy-7-methoxyflavone",
+    "SMILES": "COc1cc(O)c2c(c1)oc(c(c2=O)O)c1cccc(c1)O"
+  },
+  {
+    "Phytochemical": "4',7-Dihydroxy-3'-methylflavone",
+    "SMILES": "Oc1ccc2c(c1)oc(cc2=O)c1ccc(c(c1)C)O"
+  },
+  {
+    "Phytochemical": "Stearic acid",
+    "SMILES": "CCCCCCCCCCCCCCCCCC(=O)O"
+  },
+  {
+    "Phytochemical": "Palmitic acid",
+    "SMILES": "CCCCCCCCCCCCCCCC(=O)O"
+  },
+  {
+    "Phytochemical": "Palmitoleic acid",
+    "SMILES": "CCCCCC/C=CCCCCCCCC(=O)O"
+  },
+  {
+    "Phytochemical": "Oleic acid",
+    "SMILES": "CCCCCCCC/C=CCCCCCCCC(=O)O"
+  },
+  {
+    "Phytochemical": "Linoleic acid",
+    "SMILES": "CCCCC/C=CC/C=CCCCCCCCC(=O)O"
+  },
+  {
+    "Phytochemical": "Myristic acid",
+    "SMILES": "CCCCCCCCCCCCCC(=O)O"
+  },
+  {
+    "Phytochemical": "D-Glucuronic Acid",
+    "SMILES": "OC1O[C@H](C(=O)O)[C@H]([C@@H]([C@H]1O)O)O"
+  },
+  {
+    "Phytochemical": "Repenone",
+    "SMILES": "COC(=O)OC1Oc2ccccc2-c2c1oc1cc(O)c(c(c1c2=O)O)O"
+  },
+  {
+    "Phytochemical": "L-Rhamnose",
+    "SMILES": "O[C@H]1[C@H](C)OC([C@@H]([C@@H]1O)O)O"
+  },
+  {
+    "Phytochemical": "Stigmasterol glucoside",
+    "SMILES": "CC[C@@H](C(C)C)/C=C/[C@H]([C@H]1CC[C@@H]2[C@]1(C)CC[C@H]1[C@H]2CC=C2[C@]1(C)CC[C@@H](C2)O[C@@H]1O[C@H](CO)[C@H]([C@@H]([C@H]1O)O)O)C"
+  },
+  {
+    "Phytochemical": "stigmast-5-en-3beta-yl beta-D-glucopyranoside",
+    "SMILES": "CC[C@@H](C(C)C)CC[C@H]([C@H]1CC[C@@H]2[C@]1(C)CC[C@H]1[C@H]2CC=C2[C@]1(C)CC[C@@H](C2)O[C@@H]1OC(CO)[C@H](C(C1O)O)O)C"
+  },
+  {
+    "Phytochemical": "D-Xylose",
+    "SMILES": "O[C@@H]1COC([C@@H]([C@H]1O)O)O"
+  }
+]
